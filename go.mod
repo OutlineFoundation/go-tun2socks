@@ -1,6 +1,6 @@
 module github.com/OutlineFoundation/go-tun2socks
 
-go 1.13
+go 1.25
 
 require (
 	github.com/songgao/water v0.0.0-20190725173103-fd331bda3f4b
