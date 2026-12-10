@@ -1,6 +1,6 @@
 # go-tun2socks
 
-[![Build Status](https://travis-ci.com/eycorsican/go-tun2socks.svg?branch=master)](https://travis-ci.com/eycorsican/go-tun2socks)
+[![Build and Test](https://github.com/OutlineFoundation/go-tun2socks/actions/workflows/test.yml/badge.svg)](https://github.com/OutlineFoundation/go-tun2socks/actions/workflows/test.yml)
 
 A tun2socks implementation written in Go.
 
